@@ -1,1 +1,0 @@
-Lab Activity 0: Discussion
