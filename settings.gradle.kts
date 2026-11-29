@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "siochi_appdev"
 include(":app")
+include(":app")
